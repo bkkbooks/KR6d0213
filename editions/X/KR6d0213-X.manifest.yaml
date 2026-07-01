@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6d0213/X/v1
+canonical_location: https://kanripo.org/bkk/KR6d0213/X/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 普賢菩薩發願文
+  identifiers:
+    krp: KR6d0213
+    cbeta: X55n0914
+    cbeta_old_id: X55n0914
+    authorityid: CA0002500
+    json_key: X0914
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X55/X55n0914.xml
+    old_id: X55n0914
+  edition:
+    short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6d0213_000-X.yaml, hash: 'sha256:280154cbe8e22b2efbbbca9891c93d9f10c31ccbf4bee430d10ce7d85f99f266'}
+  - {seq: 1, filename: KR6d0213_001-X.yaml, hash: 'sha256:5aa18fee2fe67b5cecdffdae7e99ee5a3d5ec1fd4c3646b555b6d545201aca24'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6d0213_000-X.markers.yaml, hash: 'sha256:4afd2e8d87411277423f6e8ba143356ede0d736819e939f4da16600b0f59b142'}
+  - {seq: 1, role: markers, filename: assets/KR6d0213_001-X.markers.yaml, hash: 'sha256:0e3b3228eeb6dc2a9e4dac1591c8b75959949ad482d591094e50c3910cf120f3'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6d0213_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 552
+  label: 普賢菩薩發願文
+  type: juan
+  level: 1
+hash: sha256:b44a2d5021ecbfc991d9580dcd7ce1544c2c21ab4ddb98d5c397bd178a58cd6a

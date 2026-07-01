@@ -1,0 +1,42 @@
+canonical_identifier: bkk:krp/KR6d0213/v1
+canonical_location: https://kanripo.org/bkk/KR6d0213/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 普賢菩薩發願文
+  identifiers:
+    alt_id:
+    - X55n0914
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X55/X55n0914.xml
+    old_id: X55n0914
+  edition:
+    short: bkk
+editions:
+- short: 卍續
+  label: 卍續
+  source_xml_id: wit.orig
+- short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6d0213_000.yaml, hash: 'sha256:280154cbe8e22b2efbbbca9891c93d9f10c31ccbf4bee430d10ce7d85f99f266'}
+  - {seq: 1, filename: KR6d0213_001.yaml, hash: 'sha256:ef0dce66319d0165e7b3c3b5eb414a36264a67305329513bb77c62837a581c0f'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6d0213_001.markers.yaml, hash: 'sha256:f10963e04705e99949af076f85003da82f57cac516543f6725145e229d4c5d19'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6d0213_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 552
+  label: 普賢菩薩發願文
+  type: juan
+  level: 1
+hash: sha256:22df901a6246ded9c987a207deae27a8e18ae9e1244cf5c5c454789724f4dd0c
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
