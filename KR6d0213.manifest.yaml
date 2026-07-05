@@ -22,9 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6d0213_000.yaml, hash: 'sha256:280154cbe8e22b2efbbbca9891c93d9f10c31ccbf4bee430d10ce7d85f99f266'}
-  - {seq: 1, filename: KR6d0213_001.yaml, hash: 'sha256:ef0dce66319d0165e7b3c3b5eb414a36264a67305329513bb77c62837a581c0f'}
+  - {seq: 1, filename: KR6d0213_001.yaml, hash: 'sha256:5aa18fee2fe67b5cecdffdae7e99ee5a3d5ec1fd4c3646b555b6d545201aca24'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6d0213_001.markers.yaml, hash: 'sha256:f10963e04705e99949af076f85003da82f57cac516543f6725145e229d4c5d19'}
+  - {seq: 0, role: markers, filename: assets/KR6d0213_000.markers.yaml, hash: 'sha256:bfad1ec13db2e67accc0ac38039bfda0940de848b86cddad148d95fef9034723'}
+  - {seq: 1, role: markers, filename: assets/KR6d0213_001.markers.yaml, hash: 'sha256:03e1c3a35fc5be21e6f5e9c25d46bbc417f3dd2ee3238493c4e2249ef74bc110'}
 table_of_contents:
 - ref:
     seq: 1
@@ -36,7 +37,4 @@ table_of_contents:
   label: 普賢菩薩發願文
   type: juan
   level: 1
-hash: sha256:22df901a6246ded9c987a207deae27a8e18ae9e1244cf5c5c454789724f4dd0c
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:3aa7b00afc437f621bf263c92119fdfbdb547be99e3f14a10f9b8e7eca4c46e0
